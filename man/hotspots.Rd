@@ -26,7 +26,7 @@
   In general, errors do not account for geological uncertainty.
 }
 \source{
-\url{http://www.soest.hawaii.edu/GG/HCV/haw_formation.html}
+\url{https://www.soest.hawaii.edu/earthsciences_archive/HCV/haw_formation.html}
 }
 \examples{
 data(hotspots)

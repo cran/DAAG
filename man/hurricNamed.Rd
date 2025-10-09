@@ -39,7 +39,7 @@ Named US Atlantic Hurricanes
   adjusting for the severity of the storm than those with male names.
 }
 \source{
-  \url{https://www.icat.com/storms/catastrophe-resources}
+  \url{https://www.icat.com}
   Deaths except for Audrey and Katrina, are in the Excel file
   that is available from the url  
   https://www.pnas.org/doi/10.1073/pnas.1402786111
@@ -53,8 +53,6 @@ Named US Atlantic Hurricanes
 \references{
   \url{https://www.aoml.noaa.gov/hrd/hurdat/mwr_pdf/}
   \url{https://en.wikipedia.org/wiki/List_of_Atlantic_hurricanes}
-  \url{https://www.nhtsa.gov/file-downloads}
-
 Jung, Kiju, et al. "Female hurricanes are deadlier than male hurricanes." Proceedings of the National Academy of Sciences 111.24 (2014): 8782-8787.
 }
 \examples{

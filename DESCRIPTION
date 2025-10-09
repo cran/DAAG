@@ -1,8 +1,14 @@
 Package: DAAG
-Version: 1.25.6
+Version: 1.25.7
 Title: Data Analysis and Graphics Data and Functions
-Author: John H Maindonald <john@statsresearch.co.nz> and W. John Braun <john.braun@ubc.ca>
-Maintainer: W. John Braun <john.braun@ubc.ca>
+Authors@R: c(person(given = c("John", "H"),
+                      family = "Maindonald",
+                      role = "aut",
+                      email = "john@statsresearch.co.nz"),
+               person(given = c("W.", "John"),
+                      family = "Braun",
+                      role = c("aut", "cre"),
+                      email = "john.braun@ubc.ca"))
 Description: Functions and data sets used in examples and exercises in the
         text Maindonald, J.H. and Braun, W.J. (2003, 2007, 2010) "Data
         Analysis and Graphics Using R", and in an upcoming Maindonald,
@@ -20,5 +26,8 @@ URL: https://gitlab.com/daagur/DAAG
 VignetteBuilder: knitr
 Repository: CRAN
 NeedsCompilation: no
-Packaged: 2024-05-25 23:27:07 UTC; johbraun
-Date/Publication: 2024-05-26 04:40:04 UTC
+Packaged: 2025-10-08 23:16:51 UTC; johbraun
+Date/Publication: 2025-10-09 05:20:03 UTC
+Author: John H Maindonald [aut],
+  W. John Braun [aut, cre]
+Maintainer: W. John Braun <john.braun@ubc.ca>

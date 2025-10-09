@@ -20,7 +20,7 @@
 \source{
   \url{http://www.gbrathletics.com/wrec.htm} (bestTimes)
   
-  \url{http://lib.stat.cmu.edu/datasets/} (bostonc)
+  \url{https://lib.stat.cmu.edu/datasets/} (bostonc)
   }
 \references{
          Harrison, D. and Rubinfeld, D.L. 'Hedonic prices and the demand

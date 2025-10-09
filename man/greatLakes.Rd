@@ -20,9 +20,7 @@ Yearly averages of Great Lake heights: 1918 - 2009
 }
 \details{
 For more details, go to the website that is the source of the data.
-}
-\source{
-  \url{https://www.lre.usace.army.mil/Missions/Great-Lakes-Information/Great-Lakes-Information-2/Water-Level-Data/}
+  https://www.lre.usace.army.mil/Missions/Great-Lakes-Information/Great-Lakes-Information-2/Water-Level-Data/
 }
 \examples{
 data(greatLakes)

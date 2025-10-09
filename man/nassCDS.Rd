@@ -53,7 +53,6 @@ are restricted in other ways also.}
 
 \source{
   \url{https://www.stat.colostate.edu/~meyer/airbags.htm}\\
-  \url{https://www.nhtsa.gov/file-downloads}
 
 See also\\
 \url{https://maths-people.anu.edu.au/~johnm/datasets/airbags/}

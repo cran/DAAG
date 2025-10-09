@@ -9,13 +9,13 @@ library(DAAG, warn.conflicts=FALSE)
 library(latticeExtra)
 
 ## ----mf, eval=FALSE, echo=FALSE-----------------------------------------------
-#  plot(timef~time, data=nihills,
-#       xlab="Male record times",
-#       ylab="Female record times")
-#  mtext("Female vs male record times", side=3, line=0.25)
-#  mftime.lm <- lm(timef ~ time, data=nihills)
-#  abline(mftime.lm)
-#  plot(mftime.lm, which=1)
+# plot(timef~time, data=nihills,
+#      xlab="Male record times",
+#      ylab="Female record times")
+# mtext("Female vs male record times", side=3, line=0.25)
+# mftime.lm <- lm(timef ~ time, data=nihills)
+# abline(mftime.lm)
+# plot(mftime.lm, which=1)
 
 ## ----cap1, echo=F-------------------------------------------------------------
 cap1 <- "Record times for hill races are compared -- 
@@ -31,13 +31,13 @@ abline(mftime.lm)
 plot(mftime.lm, which=1)
 
 ## ----mf, eval=FALSE, echo=TRUE, tidy=FALSE------------------------------------
-#  plot(timef~time, data=nihills,
-#       xlab="Male record times",
-#       ylab="Female record times")
-#  mtext("Female vs male record times", side=3, line=0.25)
-#  mftime.lm <- lm(timef ~ time, data=nihills)
-#  abline(mftime.lm)
-#  plot(mftime.lm, which=1)
+# plot(timef~time, data=nihills,
+#      xlab="Male record times",
+#      ylab="Female record times")
+# mtext("Female vs male record times", side=3, line=0.25)
+# mftime.lm <- lm(timef ~ time, data=nihills)
+# abline(mftime.lm)
+# plot(mftime.lm, which=1)
 
 ## ----cap2, echo=F-------------------------------------------------------------
 cap2 <- "Diagnostic plots from the regession of `timef` on `time`."
@@ -57,11 +57,11 @@ gph <- update(gph, xlab="Record times for males (h)",
 print(gph)
 
 ## ----4sim-xy, ref.label="4sim-xy", eval=FALSE, echo=TRUE----------------------
-#  mftime.lm <- lm(timef ~ time, data=nihills)
-#  gph <- plotSimScat(mftime.lm, show="residuals")
-#  gph <- update(gph, xlab="Record times for males (h)",
-#                ylab="Record times for females (h)")
-#  print(gph)
+# mftime.lm <- lm(timef ~ time, data=nihills)
+# gph <- plotSimScat(mftime.lm, show="residuals")
+# gph <- update(gph, xlab="Record times for males (h)",
+#               ylab="Record times for females (h)")
+# print(gph)
 
 ## ----cap4, echo=F-------------------------------------------------------------
 cap4 <- "Residuals versus fitted values, for four sets of simulated data."
@@ -70,7 +70,7 @@ cap4 <- "Residuals versus fitted values, for four sets of simulated data."
 plotSimDiags(obj=mftime.lm, which=1, layout=c(4,1))
 
 ## ----4simwhich1-code, ref.label="4simwhich1", eval=FALSE, echo=TRUE, tidy=FALSE----
-#  plotSimDiags(obj=mftime.lm, which=1, layout=c(4,1))
+# plotSimDiags(obj=mftime.lm, which=1, layout=c(4,1))
 
 ## ----cap5, echo=F-------------------------------------------------------------
 cap5 <- "Normal probability plots for four sets of simulated
@@ -95,5 +95,5 @@ plotSimDiags(obj=mftime.lm, which=5, layout=c(4,1))
 gphs1to4 <- plotSimDiags(obj=mftime.lm, layout=c(4,2))
 
 ## ----plot1, eval=F------------------------------------------------------------
-#  update(gphs1to4[[1]], layout=c(4,2))
+# update(gphs1to4[[1]], layout=c(4,2))
 

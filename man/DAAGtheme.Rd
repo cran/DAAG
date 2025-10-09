@@ -22,7 +22,7 @@ and margin paddings \code{pad1}, \code{pad2}, \code{pad3}, and \code{pad4}.
 Margin paddings set the distance, in lines, from the tick marks to the tick labels.
 }
 \item{\dots}{
-Settings that will be passed to \code{simpleTheme()}.
+Settings that will be passed to \code{\link[lattice]{simpleTheme}}.
 }
 }
 \details{
@@ -39,12 +39,13 @@ John Maindonald.
 \note{
 The code provides an example of the creation of a functions that 
 generates themes that are tuned to specific user requirements.
-In this connection, see also \code{\link{theEconomist.theme}}.
+In this connection, see also \code{\link[latticeExtra]{theEconomist.theme}}.
 }
 \seealso{
-\code{\link{standard.theme}}, \code{\link{simpleTheme}},
-\code{\link{theEconomist.theme}},
-\code{\link{custom.theme}}
+\code{\link[lattice]{simpleTheme}},
+\code{\link[lattice]{standard.theme}},
+\code{\link[latticeExtra]{theEconomist.theme}},
+\code{\link[latticeExtra]{custom.theme}}
 }
 \examples{
 bwtheme <- DAAGtheme(pch=2:4)
